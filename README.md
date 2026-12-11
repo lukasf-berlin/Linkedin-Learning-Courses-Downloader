@@ -29,21 +29,21 @@ Just run the Setup file. A shortcut will be added to your desktop and start menu
 
 * **Linux**
 
-Open a terminal in the directory of the LinkedIn Learning Courses Downloader program then type :
+Open a terminal in the directory of the LinkedIn Learning Courses Downloader program and make the file executable:
 
 ```bash
-  chmod 777 ./Linkedin Learning Courses Downloader
+chmod +x "./Linkedin Learning Courses Downloader"
 ```
 
-  
-
-and to run the program type:
+Then run it:
 
 ```bash
-  ./Linkedin Learning Courses Downloader
+"./Linkedin Learning Courses Downloader"
 ```
 
 ## Getting the LinkedIn Learning login token cookie
+
+> **Warning:** The `li_at` value is your LinkedIn session cookie. Anyone who has it can access your account. Never share it and never paste it into issues or screenshots.
 
 #### You can now extract the token from your browser's default profile if you are logged into LinkedIn by pressing `Extract Token`. If it didn't work for you, manually get the token as follows (Make sure you are logged into LinkedIn Learning first):
 
@@ -67,12 +67,13 @@ and to run the program type:
 
 You don't need to do that if you just want to run the app but if you want to build your own version here is how:
 
-1. Open visual studio and click on file then Clone Repository.
-2. For repository location type https://github.com/ahmedayman4a/Linkedin-Learning-Courses-Downloader.git.
-3. Click Clone.
-4. The code should be on your pc now. To edit the code, open the Linkedin-Learning-Courses-Downloader.sln file.
-5. In order to run LLCD.DownloaderGUI you need to have Update.exe file inside the bin folder.
-6. You can find this file under the LLCD.DownloaderGUI folder. Just copy and paste it in the bin folder.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ahmedayman4a/Linkedin-Learning-Courses-Downloader.git
+   ```
+2. Open `Linkedin-Learning-Courses-Downloader.sln` in Visual Studio.
+3. In order to run LLCD.DownloaderGUI you need to have Update.exe file inside the bin folder.
+4. You can find this file under the LLCD.DownloaderGUI folder. Just copy and paste it in the bin folder.
 
 ## Contributions
 
@@ -90,3 +91,4 @@ Just create an [issue](https://github.com/ahmedayman4a/Linkedin-Learning-Courses
 
 - Progress bar from [ShellProgressBar Project](https://github.com/Mpdreamz/shellprogressbar)
 - Installer and Updater from [Squirrel](https://github.com/Squirrel/Squirrel.Windows)
+- 
